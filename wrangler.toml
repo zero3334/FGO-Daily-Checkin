@@ -1,4 +1,4 @@
-name = "fgo-cloudflare-worker"
+name = "fgo-daily-checkin"
 main = "src/index.js"
 compatibility_date = "2025-03-01"
 
